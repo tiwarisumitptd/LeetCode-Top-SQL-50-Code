@@ -88,9 +88,9 @@ After completing the SQL 50 Study Plan, I improved my understanding of:
 **Sumit Tiwari**
 
 LinkedIn:
-https://www.linkedin.com/in/YOUR-LINKEDIN
+https://www.linkedin.com/in/sumit-tiwari-38b08228b/
 
 GitHub:
-https://github.com/YOUR-GITHUB-USERNAME
+https://github.com/tiwarisumitptd
 
 If you found this repository helpful, please consider giving it a ⭐.
